@@ -1,0 +1,8 @@
+export { IncidentsPage } from './IncidentsPage'
+export { JfrPage } from './JfrPage'
+export { JvmPage } from './JvmPage'
+export { ModsPage } from './ModsPage'
+export { OverviewPage } from './OverviewPage'
+export { RenderPage } from './RenderPage'
+export { SettingsPage } from './SettingsPage'
+export { WorldPage } from './WorldPage'
